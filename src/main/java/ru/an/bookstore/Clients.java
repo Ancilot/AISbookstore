@@ -8,6 +8,8 @@ public class Clients {
     private String numberClient;
     private String email;
 
+    public Clients() {
+    }
 
     public Long getIdClient() {
         return idClient;

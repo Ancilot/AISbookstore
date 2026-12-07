@@ -25,7 +25,8 @@ public class NewClientController {
 
     private Stage stage;
     private Clients client;
-    private ClientsDAO clientsDAO;
+    // private ClientsDAO clientsDAO;
+    private Dao<Clients, Long> clientsDAO;
 
     public void setStage(Stage stage) {
         this.stage = stage;
@@ -42,9 +43,12 @@ public class NewClientController {
         }
     }
 
-    public void setClientsDAO(ClientsDAO clientsDAO) {
-        this.clientsDAO = clientsDAO;
-    }
+   // public void setClientsDAO(ClientsDAO clientsDAO) {
+  //      this.clientsDAO = clientsDAO;
+ //   }
+   public void setClientsDAO(Dao<Clients, Long> clientsDAO) {
+       this.clientsDAO = clientsDAO;
+   }
 
     public void setResources(ResourceBundle resources) {
         this.resources = resources;

@@ -25,7 +25,8 @@ public class ClientController {
     @FXML
     private ResourceBundle resources;
 
-    private final ClientsDAO clientsDAO = new ClientsDAO();
+//    private final ClientsDAO clientsDAO = new ClientsDAO();
+private final ClientsApiDao clientsDAO = new ClientsApiDao();
     private final LoyaltyBaseDAO loyaltyBaseDAO = new LoyaltyBaseDAO();
     private ObservableList<Clients> clientsList = FXCollections.observableArrayList();
 
