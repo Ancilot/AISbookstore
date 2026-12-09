@@ -43,7 +43,7 @@
      - POST /v1/clients — создание (201 + объект с idClient);
      - PUT /v1/clients/{id} — изменение (200 / 404);
      - DELETE /v1/clients/{id} — удаление (204 / 404).
-    - На клиенте (JavaFX) ClientController переключён с локального ClientsDAO на ClientsApiDao, который обращается к этим endpoints через HttpClient, а JSON ↔ Clients преобразует ObjectMapper (Jackson).
+    - На клиенте (JavaFX) ClientController переключён с локального ClientsDAO на ClientsApiDao, который обращается к этим endpoints через HttpClient, а JSON <-> Clients преобразует ObjectMapper (Jackson).
     - Данные отображаются в TableView<Clients>; findAll() заполняет ObservableList.
     - Записи сохраняются в PostgreSQL, клиент корректно получает/создаёт/изменяет/удаляет данные через API.
 
